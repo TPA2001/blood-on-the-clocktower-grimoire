@@ -1,0 +1,260 @@
+[
+    {
+        "id": "diyRole1",
+        "name": "秉笔",
+        "ability": "如果你在白天死亡，当晚你会得知一名善良玩家。\n\n如果你在夜晚死亡，当晚你会得知一名邪恶玩家。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "800",
+        "firstNightReminder": "",
+        "otherNightReminder": "如果秉笔在白天死亡，唤醒秉笔，对他指向一名善良玩家；如果秉笔在夜晚死亡，唤醒秉笔，对他指向一名邪恶玩家。",
+        "reminders": [
+            "死于今日"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/bingbi.png"
+    },
+    {
+        "id": "diyRole2",
+        "name": "刀客",
+        "ability": "在你的首个夜晚，你会得知一个在场的爪牙角色。每局游戏限一次，你可以在白天时公开选择一名玩家：如果他是你得知的角色，他死亡。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "690",
+        "otherNight": "",
+        "firstNightReminder": "唤醒刀客，对他展示一个在场的爪牙角色标记。",
+        "otherNightReminder": "",
+        "reminders": [
+            "得知",
+            "失去能力"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/daoke.png"
+    },
+    {
+        "id": "diyRole3",
+        "name": "道士",
+        "ability": "每个夜晚*，你要选择一名玩家：如果你选中了恶魔，你死亡，然后他醉酒直到下个黎明。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "400",
+        "firstNightReminder": "",
+        "otherNightReminder": "唤醒道士，让他选择一名玩家。如果该玩家是恶魔，道士死亡，该玩家醉酒。",
+        "reminders": [
+            "死亡",
+            "醉酒"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/daoshi.png"
+    },
+    {
+        "id": "diyRole4",
+        "name": "方士",
+        "ability": "在你的首个夜晚，你要选择一个数字。\n\n在该数字对应的那一个夜晚，你会得知对应数量的在场角色。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "800",
+        "otherNight": "1090",
+        "firstNightReminder": "唤醒方士，让他选择一个数字。如果他选择了当晚对应的数字，向他展示对应数量在场的角色标记。",
+        "otherNightReminder": "在对应数字的夜晚，唤醒方士，向他展示对应数量在场的角色标记。",
+        "reminders": [
+            "得知"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/fangshi.png"
+    },
+    {
+        "id": "diyRole5",
+        "name": "狸猫",
+        "ability": "每个夜晚*，你要选择一名玩家：如果他是善良角色且当晚被邪恶角色杀死，你和他交换角色。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "190",
+        "firstNightReminder": "",
+        "otherNightReminder": "唤醒狸猫，让他选择一名玩家。如果这名玩家是善良角色且在当晚被邪恶角色能力杀死，狸猫与他交换角色。",
+        "reminders": [
+            "太子"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/limao.png"
+    },
+    {
+        "id": "diyRole6",
+        "name": "掮客",
+        "ability": "每个夜晚，你要选择两名存活玩家：如果他们阵营相同，今晚任何玩家使用自身能力选择他们之一作为目标时，改为选中另一名玩家。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "220",
+        "otherNight": "70",
+        "firstNightReminder": "唤醒掮客，让他选择两名玩家，如果这两名玩家阵营相同，放置“熟客”标记。",
+        "otherNightReminder": "唤醒掮客，让他选择两名玩家，如果这两名玩家阵营相同，放置“熟客”标记。",
+        "reminders": [
+            "熟客"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/qianke.png"
+    },
+    {
+        "id": "diyRole7",
+        "name": "史官",
+        "ability": "每个夜晚*，如果今天白天有玩家死于处决，你会得知存活镇民的数量。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "1100",
+        "firstNightReminder": "",
+        "otherNightReminder": "如果白天有玩家死于处决，唤醒史官。对他用手势比划存活的镇民玩家的数量。",
+        "reminders": [
+            "死于今日"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/shiguan.png"
+    },
+    {
+        "id": "diyRole8",
+        "name": "提刑官",
+        "ability": "在你首次提名玩家后，你会在当晚得知他的角色。恶魔会被你的能力当作善良角色。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "920",
+        "firstNightReminder": "",
+        "otherNightReminder": "如果今天白天提刑官发起过提名，唤醒提刑官，对他展示那名玩家的角色标记。",
+        "reminders": [
+            "已提名",
+            "失去能力"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/tixingguan.png"
+    },
+    {
+        "id": "diyRole9",
+        "name": "巡察",
+        "ability": "每个夜晚*，你要选择两个善良角色（与上个夜晚不同）：如果他们都存活，他们当晚不会死亡。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "200",
+        "firstNightReminder": "",
+        "otherNightReminder": "唤醒巡察，让他选择角色列表上的两个善良角色的图标。如果对应的两名玩家都存活，他们今晚不死。",
+        "reminders": [
+            "不会死亡"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/xuncha.png"
+    },
+    {
+        "id": "diyRole10",
+        "name": "引路人",
+        "ability": "每个夜晚，你要选择至多三名玩家：你会得知今晚是否有邪恶玩家的能力选择或影响了他们之中的玩家。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "820",
+        "otherNight": "1130",
+        "firstNightReminder": "唤醒引路人，让他选择一至三名玩家，以点头或摇头告知他选择的玩家中是否有玩家在当晚被邪恶玩家的能力选择或影响过。",
+        "otherNightReminder": "唤醒引路人，让他选择一至三名玩家，以点头或摇头告知他选择的玩家中是否有玩家在当晚被邪恶玩家的能力选择或影响过。",
+        "reminders": [],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/yinluren.png"
+    },
+    {
+        "id": "diyRole11",
+        "name": "鸩",
+        "ability": "每局游戏限一次，在夜晚时*，你可以选择一个镇民角色：如果他在场，他中毒并死亡。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "700",
+        "firstNightReminder": "",
+        "otherNightReminder": "如果鸩未曾使用能力，唤醒鸩，他可以摇头不使用能力，或选择一个镇民角色。",
+        "reminders": [
+            "中毒",
+            "死亡"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/zhen.png"
+    },
+    {
+        "id": "diyRole12",
+        "name": "知府",
+        "ability": "每个夜晚*，你会得知今天是否有非镇民且非旅行者的玩家死亡。",
+        "team": "townsfolk",
+        "sch_team": "镇民",
+        "firstNight": "",
+        "otherNight": "1110",
+        "firstNightReminder": "",
+        "otherNightReminder": "唤醒知府，以点头或摇头告知他今天白天和当晚是否有非镇民且非旅行者的玩家死亡。",
+        "reminders": [
+            "客死他乡"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/zhifu.png"
+    },
+    {
+        "id": "diyRole13",
+        "name": "入殓师",
+        "ability": "如果你提名了恶魔且他死于这次处决，你会变成那个邪恶的恶魔。当剩余存活玩家小于等于四人时（旅行者除外），你失去能力。",
+        "team": "outsider",
+        "sch_team": "外来者",
+        "firstNight": "",
+        "otherNight": "350",
+        "firstNightReminder": "",
+        "otherNightReminder": "如果入殓师的能力曾被触发，唤醒他并告知他变成了哪个恶魔角色。",
+        "reminders": [
+            "是恶魔"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/rulianshi.png"
+    },
+    {
+        "id": "diyRole14",
+        "name": "画皮",
+        "ability": "在你的首个夜晚，你要选择一名存活玩家：他死亡但会被当作存活。\n\n当他下一次即将死亡时，他重生，随后你重获能力。",
+        "team": "minion",
+        "sch_team": "爪牙",
+        "firstNight": "280",
+        "otherNight": "",
+        "firstNightReminder": "唤醒画皮，让他攻击一名存活玩家，该玩家变成活尸。",
+        "otherNightReminder": "",
+        "reminders": [
+            "以为存活",
+            "重获能力"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/huapi.png"
+    },
+    {
+        "id": "diyRole15",
+        "name": "暴君",
+        "ability": "每个夜晚*，你可以选择至多两名玩家：他们死亡。\n\n你选择的玩家数量不能与上个夜晚死亡的玩家数量相同（超过二人时算作二人）。",
+        "team": "demon",
+        "sch_team": "恶魔",
+        "firstNight": "",
+        "otherNight": "640",
+        "firstNightReminder": "",
+        "otherNightReminder": "唤醒暴君，他可以选择不攻击或者至多攻击两名玩家，他不能选择与上个夜晚死亡玩家数量相同的人数（超过两名玩家死亡则算作两名玩家）。",
+        "reminders": [
+            "死亡"
+        ],
+        "remindersGlobal": [],
+        "setup": 0,
+        "image": "https://oss.gstonegames.com/data_file/clocktower/web/icons/baojun.png"
+    }
+]

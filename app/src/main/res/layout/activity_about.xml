@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/botc_bg_light">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/botc_primary"
+        android:elevation="4dp"
+        android:padding="8dp">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/abc_ic_ab_back_material"
+            android:tint="@color/botc_accent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="关于与使用说明"
+            android:textColor="@color/botc_on_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbarStyle="outsideOverlay">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- App Info Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="血染钟楼魔典工具"
+                android:textColor="@color/botc_accent"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="BOTC Grimoire Tool · v1.2.0"
+                android:textColor="@color/botc_on_primary"
+                android:alpha="0.7"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/botc_divider" />
+
+            <!-- Detailed Instructions Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="使用说明"
+                android:textColor="@color/botc_accent"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="6dp"
+                android:text="1. 剧本选择与导入\n   - 在主界面点击“开始游戏”，在弹出的剧本列表中选择您想游玩的剧本。\n   - 若内置剧本不足，点击“导入剧本”可选择手机存储中的 JSON 格式剧本文件。\n\n2. 角色分配\n   - 进入剧本后，根据玩家人数调整顶部的“玩家人数”。\n   - 系统会根据标准配置高亮推荐数量。您可以手动勾选角色，或点击“随机选取”。\n\n3. 魔典操作 (Grimoire)\n   - 分配完成后进入魔典界面，点击玩家头像可修改状态：死亡、醉酒、中毒、保护等标记。\n   - 点击角色名可查阅详细能力说明。\n\n4. 夜晚提醒\n   - 魔典右上角可查看当前夜晚的行动顺序。系统会根据在场角色自动生成清单。\n\n5. 工具与百科\n   - “角色百科”可随时查阅所有角色的详细技能解释。“历史记录”可查看往局信息。"
+                android:textColor="@color/botc_on_primary"
+                android:textSize="16sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/botc_divider" />
+
+            <!-- Credits Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="致谢与声明"
+                android:textColor="@color/botc_accent"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="5dp"
+                android:text="【免责声明】\n本App由开源爱好者开发，仅供玩家辅助游玩血染钟楼。所有游戏资源版权归 The Pandemonium Institute 所有。如有侵权，请联系删除。\n\n【特别感谢】\n改进自 bilibili 神经、帝 的开源 App，感谢原作者。感谢所有提供剧本数据与测试反馈的玩家。"
+                android:textColor="@color/botc_on_primary"
+                android:alpha="0.8"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/botc_divider" />
+
+            <!-- Future Plans Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="制作不易与未来计划"
+                android:textColor="@color/botc_accent"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="6dp"
+                android:text="个人开发者业余时间开发，从解析剧本逻辑到重绘UI，每一个细节都包含了对这款游戏的热爱。目前App仍处于持续优化阶段。
+                \n\n【未来计划】\n- 添加剧本导出功能，一键导出剧本的对应PDF。
+                \n- 接入更智能的“说书人助手”，自动根据场上局势给出技能结算提示。
+                \n- 优化历史对局回放功能。\n- 支持更多自定义扩展剧本的解析。\
+                n- 迁移到微信小程序。"
+                android:textColor="@color/botc_on_primary"
+                android:textSize="15sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/botc_divider" />
+
+            <!-- Support Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="支持开发者"
+                android:textColor="@color/botc_accent"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="如果您觉得这个工具对您的说书体验有所帮助，欢迎请开发者喝杯咖啡，这将是我持续更新的最大动力！"
+                android:textColor="@color/botc_on_primary"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/iv_donation"
+                android:layout_width="240dp"
+                android:layout_height="320dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:scaleType="fitCenter"
+                android:background="@drawable/bk1"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:text="扫描上方二维码支持作者"
+                android:textColor="@color/botc_on_primary"
+                android:alpha="0.6"
+                android:textSize="12sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="40dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

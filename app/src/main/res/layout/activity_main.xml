@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <ImageView
+        android:id="@+id/iv_logo"
+        android:layout_width="320dp"
+        android:layout_height="160dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:src="@drawable/logo"
+        android:elevation="10dp" />
+
+    <ImageButton
+        android:id="@+id/btn_music_toggle"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_lock_silent_mode_off"
+        android:tint="@color/botc_accent"
+        android:padding="8dp"
+        android:scaleType="fitCenter" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="60dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="40dp">
+
+        <Button
+            android:id="@+id/btn_wiki"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="钟楼百科"
+            android:textColor="@color/botc_on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/botc_primary"
+            android:background="@drawable/btn_modern"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/btn_grimoire_start"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="开始游戏"
+            android:textColor="@color/botc_on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/botc_accent"
+            android:background="@drawable/btn_modern"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/btn_player_record"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="玩家记录版"
+            android:textColor="@color/botc_on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/botc_primary"
+            android:background="@drawable/btn_modern"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/btn_history"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="历史对局"
+            android:textColor="@color/botc_on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/botc_primary"
+            android:background="@drawable/btn_modern"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp" />
+
+        <Button
+            android:id="@+id/btn_import_script"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="导入剧本"
+            android:textColor="@color/botc_on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/botc_primary"
+            android:background="@drawable/btn_modern"
+            android:layout_marginBottom="24dp"
+            android:elevation="4dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_clear_cache"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="清理缓存"
+                android:textColor="@color/botc_on_primary"
+                android:textSize="14sp"
+                android:backgroundTint="@color/botc_primary"
+                android:background="@drawable/btn_modern"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_about"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="使用说明"
+                android:textColor="@color/botc_on_primary"
+                android:textSize="14sp"
+                android:backgroundTint="@color/botc_primary"
+                android:background="@drawable/btn_modern"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Overlay for script selection (initially hidden) -->
+    <LinearLayout
+        android:id="@+id/ll_script_selector"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_script_selection"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="选择剧本"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/botc_accent"
+                android:shadowColor="@color/botc_shadow"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="2"
+                android:layout_centerHorizontal="true"/>
+
+            <ImageButton
+                android:id="@+id/iv_close_selector"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/an"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:padding="8dp"
+                android:scaleType="fitCenter"/>
+        </RelativeLayout>
+
+        <EditText
+            android:id="@+id/et_script_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/btn_modern"
+            android:backgroundTint="@color/botc_bg_card"
+            android:hint="搜索剧本..."
+            android:padding="12dp"
+            android:textColor="@color/botc_on_surface"
+            android:textColorHint="@color/botc_on_surface_hint"
+            android:textSize="14sp"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:drawablePadding="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_scripts"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="24dp">
+
+            <Button
+                android:id="@+id/btn_next"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="下一步"
+                android:textColor="@color/botc_on_primary"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/btn_modern"
+                android:enabled="false"
+                android:alpha="0.5" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/pb_loading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        android:indeterminateTint="@color/botc_accent"
+        android:elevation="20dp" />
+
+</RelativeLayout>

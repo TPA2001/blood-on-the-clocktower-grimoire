@@ -1,0 +1,44 @@
+# Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+*.hprof
+*.pyc
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration file (sdk path, alias and etc)
+local.properties
+.settings/
+.load-properties
+
+# Log Files
+*.log
+
+# Android-specific
+captures/
+*.keystore
+*.jks
+
+# Generated files
+gen/
+out/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Version Control
+.vim/
+*.swp
+*.swo
+*~
+
+# Windows files
+Desktop.ini
+ehthumbs.db
+Icon?
+Thumbs.db

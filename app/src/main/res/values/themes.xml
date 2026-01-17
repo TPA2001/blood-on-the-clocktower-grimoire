@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.NewApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/botc_primary</item>
+        <item name="colorPrimaryVariant">@color/botc_primary_dark</item>
+        <item name="colorOnPrimary">@color/botc_on_primary</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/botc_accent</item>
+        <item name="colorSecondaryVariant">@color/botc_accent_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/botc_bg_light</item>
+        <!-- Customize your theme here. -->
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="colorAccent">@color/botc_accent</item>
+    </style>
+
+    <style name="OpaqueDialog" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@color/botc_bg_light</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="TransparentDialog" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>

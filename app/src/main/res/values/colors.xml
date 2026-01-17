@@ -1,0 +1,42 @@
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- BOTC Light Theme Colors -->
+    <color name="botc_primary">#F4EBD0</color> <!-- 羊皮纸背景色 -->
+    <color name="botc_primary_dark">#D6C9A8</color>
+    <color name="botc_on_primary">#2C241E</color> <!-- 深色文字 -->
+    <color name="botc_accent">#8E2424</color> <!-- 暗红色/干涸血迹色 -->
+    <color name="botc_accent_dark">#5A1212</color>
+    <color name="botc_accent_light">#D32F2F</color>
+    
+    <color name="botc_bg_light">#FDFBF5</color>
+    <color name="botc_bg_night">#0D0D0D</color> <!-- 极深午夜黑 -->
+    <color name="botc_primary_night">#1A1616</color> <!-- 深色背景块（带点血色调） -->
+    <color name="botc_primary_dark_night">#120E0E</color>
+    <color name="botc_on_primary_night">#D4C4B5</color> <!-- 羊皮纸浅色文字 -->
+    <color name="botc_accent_night">#A32929</color> <!-- 沉稳血红色 -->
+    
+    <color name="botc_divider">#302C241E</color>
+    <color name="botc_bg_card">#FFFFFF</color>
+    <color name="botc_bg_overlay">#80000000</color>
+    <color name="botc_bg_overlay_night">#B0000000</color>
+    <color name="botc_on_surface">#2C241E</color>
+    <color name="botc_on_surface_hint">#804A3F35</color>
+    
+    <!-- Role Colors (Consistent with BOTC Theme) -->
+    <color name="team_townsfolk">#2E7D32</color> <!-- 森林绿 -->
+    <color name="team_outsider">#1565C0</color> <!-- 皇室蓝 -->
+    <color name="team_minion">#E65100</color> <!-- 焦橙色 -->
+    <color name="team_demon">#B71C1C</color> <!-- 鲜血红 -->
+    <color name="team_traveler">#6A1B9A</color> <!-- 紫色 -->
+    <color name="team_fabled">#F9A825</color> <!-- 金色 -->
+    <color name="botc_on_primary_hint">#804A3F35</color> <!-- 半透明文字 -->
+    <color name="botc_shadow">#20000000</color> <!-- 柔和阴影 -->
+    <color name="botc_error">#FF4444</color>
+</resources>
